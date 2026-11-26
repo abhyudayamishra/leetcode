@@ -1,22 +1,21 @@
 class Solution {
     public List<Boolean> kidsWithCandies(int[] candies, int extraCandies) {
-        int max=candies[0];
+        List<Boolean> list = new ArrayList<>();
+        int max = Integer.MIN_VALUE;
         for(int i=0;i<candies.length;i++){
             if(candies[i]>max){
-                max=candies[i];
+                max = candies[i];
             }
         }
-        List<Boolean> arr = new ArrayList<>();
-        for(int i=0;i<candies.length;i++){
-            candies[i]=candies[i]+extraCandies;
-            if(candies[i]>=max){
-             arr.add(true);
+        for(int i =0;i<candies.length;i++){
+            int FinalCandies = candies[i]+ extraCandies;
+            if(FinalCandies>=max){
+                list.add(true);
             }
             else{
-                arr.add(false);
+                list.add(false);
             }
         }
-        return arr;
-        
+        return list;
     }
 }
