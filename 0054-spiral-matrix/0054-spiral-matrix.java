@@ -1,35 +1,34 @@
 class Solution {
-    public List<Integer> spiralOrder(int[][] arr) {
-      List<Integer> ans = new ArrayList<>();
-    int m = arr.length, n = arr[0].length;  
-    int fr = 0, fc = 0, lr = m-1, lc = n-1;
-    while(fr<=lr && fc<=lc){
-        for(int j = fc;j<=lc;j++){
-            ans.add(arr[fr][j]);
-        }
-        fr++;
-            if(fr>lr || fc>lc){
-                break;
+    public List<Integer> spiralOrder(int[][] matrix) {
+         List<Integer> list = new ArrayList<>();
+        int startingRow = 0;
+        int endingRow = matrix.length-1;
+        int startingCol = 0;
+        int endingCol = matrix[0].length-1;
+        while(startingRow <= endingRow && startingCol <= endingCol){
+            for(int col = startingCol;col<=endingCol;col++){
+             list.add(matrix[startingRow][col]);
             }
-        for(int i = fr;i<=lr;i++){
-            ans.add(arr[i][lc]);
-        }
-        lc--;
-            if(fr>lr || fc>lc){
-                break;
+            startingRow++;
+            for(int row = startingRow;row<=endingRow;row++){
+             list.add(matrix[row][endingCol]);
             }
-        for(int j = lc;j>=fc;j--){
-            ans.add(arr[lr][j]);
-        }
-        lr--;
-            if(fr>lr || fc>lc){
-                break;
+            endingCol--;
+            //agar sirf ek huyi to ye error de dega
+            if(startingRow<=endingRow){
+            for(int col = endingCol;col>=startingCol;col--){
+             list.add(matrix[endingRow][col]);
             }
-        for(int i = lr;i>=fr;i--){
-            ans.add(arr[i][fc]);
-        }fc++;
-        
-    }
-    return ans;
+            }
+            endingRow--;
+            if(startingCol<=endingCol){
+            for(int row = endingRow;row>=startingRow;row--){
+             list.add(matrix[row][startingCol]);
+            }
+            }
+            startingCol++;
+            
+        } 
+        return list;
     }
 }
