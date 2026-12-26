@@ -1,23 +1,26 @@
 class Solution {
-    public int calPoints(String[] operations) {
-       ArrayList<Integer> ans = new ArrayList<>();
-       for(int i=0;i<operations.length;i++){
-        if(operations[i].equals("C")&& ans.size()!=0){
-            ans.remove(ans.size()-1);
-        }else if(operations[i].equals("D")){
-            int a = 2*ans.get(ans.size()-1);
-            ans.add(a);
-        }else if(operations[i].equals("+")){
-            int sum = ans.get(ans.size()-1) + ans.get(ans.size()-2);
-            ans.add(sum);
-        }else{
-            ans.add(Integer.parseInt(operations[i]));
+    public int calPoints(String[] arr) {
+        ArrayList<Integer> list = new ArrayList<>();
+         int sum =0;
+         //string ko compare karne ke liye .equals use karte hai
+        for(int i =0;i<arr.length;i++){
+           if(arr[i].equals("D")) {
+           int num = 2 * list.get(list.size()-1);
+           list.add(num);
         }
-       } 
-       int sum =0;
-       for(int i =0;i<ans.size();i++){
-           sum = sum + ans.get(i);
-       }
-       return sum;
+        else if(arr[i].equals("C")) {
+         list.remove(list.size()-1);
+        }
+        else if(arr[i].equals("+")) {
+         list.add(list.get(list.size()-1) + list.get(list.size()-2));
+        }
+        else {
+        list.add(Integer.parseInt(arr[i]));
+        }
+        }
+        for(int i =0;i<list.size();i++){
+            sum += list.get(i);
+        }
+        return sum;
     }
 }
