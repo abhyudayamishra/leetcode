@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2149-rearrange-array-elements-by-sign](https://github.com/abhyudayamishra/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2643-row-with-maximum-ones](https://github.com/abhyudayamishra/leetcode/tree/master/2643-row-with-maximum-ones) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/abhyudayamishra/leetcode/tree/master/3005-count-elements-with-maximum-frequency) |
+| [3285-find-indices-of-stable-mountains](https://github.com/abhyudayamishra/leetcode/tree/master/3285-find-indices-of-stable-mountains) |
 ## Prefix Sum
 |  |
 | ------- |
