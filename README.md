@@ -90,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/abhyudayamishra/leetcode/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
 | [1512-number-of-good-pairs](https://github.com/abhyudayamishra/leetcode/tree/master/1512-number-of-good-pairs) |
 | [2235-add-two-integers](https://github.com/abhyudayamishra/leetcode/tree/master/2235-add-two-integers) |
+| [3894-traffic-signal-color](https://github.com/abhyudayamishra/leetcode/tree/master/3894-traffic-signal-color) |
 ## Counting
 |  |
 | ------- |
@@ -131,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1389-create-target-array-in-the-given-order](https://github.com/abhyudayamishra/leetcode/tree/master/1389-create-target-array-in-the-given-order) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/abhyudayamishra/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3842-toggle-light-bulbs](https://github.com/abhyudayamishra/leetcode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/abhyudayamishra/leetcode/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
@@ -224,4 +226,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0682-baseball-game](https://github.com/abhyudayamishra/leetcode/tree/master/0682-baseball-game) |
+## String
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/abhyudayamishra/leetcode/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
