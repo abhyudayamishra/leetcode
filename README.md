@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1572-matrix-diagonal-sum](https://github.com/abhyudayamishra/leetcode/tree/master/1572-matrix-diagonal-sum) |
 | [1732-find-the-highest-altitude](https://github.com/abhyudayamishra/leetcode/tree/master/1732-find-the-highest-altitude) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/abhyudayamishra/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2164-sort-even-and-odd-indices-independently](https://github.com/abhyudayamishra/leetcode/tree/master/2164-sort-even-and-odd-indices-independently) |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/abhyudayamishra/leetcode/tree/master/2341-maximum-number-of-pairs-in-array) |
 | [2643-row-with-maximum-ones](https://github.com/abhyudayamishra/leetcode/tree/master/2643-row-with-maximum-ones) |
 | [2733-neither-minimum-nor-maximum](https://github.com/abhyudayamishra/leetcode/tree/master/2733-neither-minimum-nor-maximum) |
@@ -115,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/abhyudayamishra/leetcode/tree/master/0414-third-maximum-number) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/abhyudayamishra/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/abhyudayamishra/leetcode/tree/master/1460-make-two-arrays-equal-by-reversing-subarrays) |
+| [2164-sort-even-and-odd-indices-independently](https://github.com/abhyudayamishra/leetcode/tree/master/2164-sort-even-and-odd-indices-independently) |
 | [2733-neither-minimum-nor-maximum](https://github.com/abhyudayamishra/leetcode/tree/master/2733-neither-minimum-nor-maximum) |
 | [3842-toggle-light-bulbs](https://github.com/abhyudayamishra/leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Counting Sort
